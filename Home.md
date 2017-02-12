@@ -27,9 +27,14 @@ note we put a semicolon at the beginning.
 
 ![Path var](https://cloud.githubusercontent.com/assets/9215519/22864929/81ea2e4a-f15a-11e6-9403-19a0a959f35f.png)
 
-### Validate installation
+### Validate Python installation
 
 Open a terminal (windows + R --> cmd) and type `python --version` and `pip --version`
 The output should look similar to this: (maybe not exactly the same version)
 ![python version](https://cloud.githubusercontent.com/assets/9215519/22864982/42fb6fa4-f15b-11e6-9fec-b9c49539ffd2.png)
 
+### Install RobotFramework
+
+Open a terminal and type:
+`pip install robotframework`
+`pip install robotframework-selenium2library`
