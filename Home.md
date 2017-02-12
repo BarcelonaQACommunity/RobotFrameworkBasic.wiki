@@ -40,3 +40,9 @@ Open a terminal and type:
 `pip install robotframework`
 
 `pip install robotframework-selenium2library`
+
+validate the installation typing:
+
+`robot --version`
+
+At this point you have your workmachine ready to code! :smile: 
