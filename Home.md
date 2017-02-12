@@ -46,3 +46,11 @@ validate the installation typing:
 `robot --version`
 
 At this point you have your workmachine ready to code! :smile: 
+
+## Execute tests
+
+Open a terminal inside the path of your project(right click and open command window here for example) and type:
+
+`robot "folder name where are the tests allocated"`
+
+or type: `robot file_test.robot`
