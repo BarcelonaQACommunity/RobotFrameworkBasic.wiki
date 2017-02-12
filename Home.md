@@ -11,3 +11,18 @@ Note: the steps are designed to be followed for a Windows users.
 1. Download Python2.X, Actually Python 3.X doesn't work well with library Selenium2Library which is used to run the tests.
 https://www.python.org/downloads/ ![python2X](https://cloud.githubusercontent.com/assets/9215519/22864647/bd29bbf6-f155-11e6-8e19-8abd2aab6f5a.png)
 
+2. Install it :)
+
+3. Find Python Paths installation. In this example was installed in the default path so, the paths we need are:
+ * C:\Python27
+ * C:\Python27\Scripts
+ 
+
+4. Add to the **PATH variable** `;C:\Python27;C:\Python27\Scripts` to the **Environment variables**
+
+![computer prop](https://cloud.githubusercontent.com/assets/9215519/22864738/11dc0388-f157-11e6-9263-45650fa8dcf9.png)
+
+![env var](https://cloud.githubusercontent.com/assets/9215519/22864808/3f11ccba-f158-11e6-944a-e4334f9b924a.png)
+
+![Path var](https://cloud.githubusercontent.com/assets/9215519/22864929/81ea2e4a-f15a-11e6-9403-19a0a959f35f.png)
+
