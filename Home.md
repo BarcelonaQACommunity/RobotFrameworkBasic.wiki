@@ -36,5 +36,5 @@ The output should look similar to this: (maybe not exactly the same version)
 ### Install RobotFramework
 
 Open a terminal and type:
-`pip install robotframework`
-`pip install robotframework-selenium2library`
+ *`pip install robotframework`
+ *`pip install robotframework-selenium2library`
