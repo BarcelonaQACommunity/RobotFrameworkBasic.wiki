@@ -19,6 +19,7 @@ https://www.python.org/downloads/ ![python2X](https://cloud.githubusercontent.co
  
 
 4. Add to the **PATH variable** `;C:\Python27;C:\Python27\Scripts` to the **Environment variables**
+note we put a semicolon at the beginning.
 
 ![computer prop](https://cloud.githubusercontent.com/assets/9215519/22864738/11dc0388-f157-11e6-9263-45650fa8dcf9.png)
 
