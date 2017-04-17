@@ -69,4 +69,5 @@ The exercices requires the use of requests so:
 `pip install -U requests`
 
 `pip install -U robotframework-requests`
+
 Now we can work with RIDE! :smiley: 
