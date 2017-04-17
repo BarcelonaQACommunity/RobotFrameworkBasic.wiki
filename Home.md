@@ -37,13 +37,13 @@ The output should look similar to this: (maybe not exactly the same version)
 
 Open a terminal and type:
 
-`pip install robotframework`
+`pip install -U robotframework`
 
 `pip install -U requests`
 
 `pip install -U robotframework-requests`
 
-`pip install robotframework-selenium2library`
+`pip install -U robotframework-selenium2library`
 
 validate the installation typing:
 
