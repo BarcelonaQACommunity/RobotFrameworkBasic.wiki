@@ -47,10 +47,21 @@ validate the installation typing:
 
 At this point you have your workmachine ready to code! :smile: 
 
-## Execute tests
+## Execute tests _(optional)_
 
 Open a terminal inside the path of your project(right click and open command window here for example) and type:
 
 `robot "folder name where are the tests allocated"`
 
 or type: `robot file_test.robot`
+
+## Install RIDE
+
+RIDE is an editor designed to facilitate the work it. Even it doesn't look quite modern, it's very useful.
+
+So, in order to use it, first we have to install the [wxPython](http://wxpython.org/). It is GUI controller cross-platform. we have to install the version: https://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-win32-unicode-2.8.12.1-py27.exe/download
+
+Then we have to download the ride source.
+`pip install roboframework-ride`
+
+Now we can work with RIDE! :smiley: 
