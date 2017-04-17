@@ -39,6 +39,10 @@ Open a terminal and type:
 
 `pip install robotframework`
 
+`pip install -U requests`
+
+`pip install -U robotframework-requests`
+
 `pip install robotframework-selenium2library`
 
 validate the installation typing:
@@ -64,10 +68,5 @@ So, in order to use it, first we have to install the [wxPython](http://wxpython.
 Then we have to install the ride source.
 `pip install roboframework-ride`
 
-The exercices requires the use of requests so:
-
-`pip install -U requests`
-
-`pip install -U robotframework-requests`
 
 Now we can work with RIDE! :smiley: 
