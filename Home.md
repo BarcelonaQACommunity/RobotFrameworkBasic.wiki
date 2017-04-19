@@ -37,19 +37,18 @@ The output should look similar to this: (maybe not exactly the same version)
 
 Open a terminal and type:
 
-`pip install -U robotframework`
-
-`pip install -U requests`
-
-`pip install -U robotframework-requests`
-
-`pip install -U robotframework-selenium2library`
+```
+   pip install -U robotframework
+   pip install -U requests
+   pip install -U robotframework-requests
+   pip install -U robotframework-selenium2library
+```
 
 validate the installation typing:
 
 `robot --version`
 
-At this point you have your workmachine ready to code! :smile: 
+At this point, you have your work machine ready to code! :smile: 
 
 ## Execute tests _(optional)_
 
@@ -63,7 +62,7 @@ or type: `robot file_test.robot`
 
 RIDE is an editor designed to facilitate the work it. Even it doesn't look quite modern, it's very useful.
 
-So, in order to use it, first we have to install the [wxPython](http://wxpython.org/). It is GUI controller cross-platform. we have to install the version: https://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-win32-unicode-2.8.12.1-py27.exe/download
+So, in order to use it, first, we have to install the [wxPython](http://wxpython.org/). It is GUI controller cross-platform. we have to install the version: https://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-win32-unicode-2.8.12.1-py27.exe/download
 
 Then we have to install the ride source.
 `pip install roboframework-ride`
