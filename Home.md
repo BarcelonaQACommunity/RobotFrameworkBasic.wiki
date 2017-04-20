@@ -65,7 +65,7 @@ RIDE is an editor designed to facilitate the work it. Even it doesn't look quite
 So, in order to use it, first, we have to install the [wxPython](http://wxpython.org/). It is GUI controller cross-platform. we have to install the version: https://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-win32-unicode-2.8.12.1-py27.exe/download
 
 Then we have to install the ride source.
-`pip install roboframework-ride`
+`pip install robotframework-ride`
 
 
 Now we can work with RIDE! :smiley: 
